@@ -1,0 +1,20 @@
+meta {
+  name: 2 - Commande avec panne e-mail
+  type: http
+  seq: 2
+}
+
+post {
+  url: http://localhost:8080/sahel/api/commandes
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "client": "PANNE",
+    "lignes": [
+      { "produit": "Dattes", "quantite": 3, "prixUnitaire": 400 }
+    ]
+  }
+}

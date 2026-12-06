@@ -1,0 +1,21 @@
+meta {
+  name: 1 - Passer une commande
+  type: http
+  seq: 1
+}
+
+post {
+  url: http://localhost:8080/sahel/api/commandes
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "client": "Aminata",
+    "lignes": [
+      { "produit": "Thé vert", "quantite": 2, "prixUnitaire": 150 },
+      { "produit": "Melhfa", "quantite": 1, "prixUnitaire": 2500 }
+    ]
+  }
+}
